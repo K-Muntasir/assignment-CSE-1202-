@@ -15,10 +15,14 @@ int main() {
     if(isOdd(7)) {
         printf("7 is odd\n");
     }
+    else
+        printf("7 is not odd\n");
     
     if(isEven(8)) {
         printf("8 is even\n");
     }
+    else
+        printf("8 is not even\n");
     
     printf("Digit sum of 1234: %d\n", digitSum(1234));
     printf("Reverse of 12345: %d\n\n", reverseNumber(12345));
@@ -46,6 +50,8 @@ int main() {
     if(palindrome(121)) {
         printf("121 is palindrome\n");
     }
+    else
+        printf("121 is not palindrome\n");
     printf("\n");
 
 
